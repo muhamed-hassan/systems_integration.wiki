@@ -1,4 +1,4 @@
-# Playing with reactive paradigm using `System integration POC`
+# [Valuable Reference](https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html). Nice to check upon need according to use cases on hand.
 
 ### GET [200 OK -> SUCCESS]
     a. request to fetch data
