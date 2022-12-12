@@ -1,3 +1,5 @@
+# GET 
+
 - GET  /v2/employees/{id}
 - Request:
   - Body: 
