@@ -27,4 +27,30 @@
 
 ***
 
-...
+- GET  /v2/employees/client_error
+- Request:
+  - Body: 
+    - NONE
+- Response:
+  - Body: NONE
+  - HttpStatus: 400
+
+***
+
+- GET  /v2/employees/server_error
+- Request:
+  - Body: 
+    - NONE
+- Response:
+  - Body: NONE
+  - HttpStatus: 500
+
+***
+
+- GET  /v2/employees/other_error
+- Request:
+  - Body: 
+    - NONE
+- Response:
+  - Body: NONE
+  - HttpStatus: 408
