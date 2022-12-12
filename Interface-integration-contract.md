@@ -62,3 +62,11 @@
 - Response:
   - Body: NONE
   - HttpStatus: 408
+
+[Example from Backend System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java#L76)
+
+[Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L31)
+
+***
+***
+***
