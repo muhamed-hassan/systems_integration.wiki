@@ -14,7 +14,7 @@
   - Body: 
     - NONE
 - Response:
-  - Body: List<SavedEmployee> `[{id: int32, name: text, title: text}, ...]`
+  - Body: List of SavedEmployee `[{id: int32, name: text, title: text}, ...]`
   - HttpStatus: 200
 
 ***
