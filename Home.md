@@ -10,25 +10,25 @@
     c. requests to mimc system errors
         i. URI [/resources/client_error] -> [400 BAD_REQUEST]
         ii. URI [/resources/server_error] -> [500 INTERNAL_SERVER_ERROR]
-        iii. URI [/resources/other_error] -> [500 INTERNAL_SERVER_ERROR]
+        iii. URI [/resources/other_error] -> [408 REQUEST_TIMEOUT]
 ### POST [201 CREATED -> SUCCESS] with location header of the created resource [/resources/{idOfResource}] in case of future interest
     a. request to create new data over backend side that holds a data inside its payload
         i. URI [/resources]
     b. requests to mimc system errors
         i. URI [/resources/client_error] -> [400 BAD_REQUEST]
         ii. URI [/resources/server_error] -> [500 INTERNAL_SERVER_ERROR]
-        iii. URI [/resources/other_error] -> [500 INTERNAL_SERVER_ERROR]
+        iii. URI [/resources/other_error] -> [408 REQUEST_TIMEOUT]
 ### DELETE [204 NO_CONTENT -> SUCCESS]
     a. request to delete data over backend side
         i. URI [/resources/{idOfResource}]
     b. requests to mimc system errors
         i. URI [/resources/client_error] -> [400 BAD_REQUEST]
         ii. URI [/resources/server_error] -> [500 INTERNAL_SERVER_ERROR]
-        iii. URI [/resources/other_error] -> [500 INTERNAL_SERVER_ERROR]
+        iii. URI [/resources/other_error] -> [408 REQUEST_TIMEOUT]
 ### PATCH [204 NO_CONTENT -> SUCCESS]
     a. request to change data over backend side that holds a new state of this data inside its payload
         i. URI [/resources]
     b. requests to mimc system errors
         i. URI [/resources/client_error] -> [400 BAD_REQUEST]
         ii. URI [/resources/server_error] -> [500 INTERNAL_SERVER_ERROR]
-        iii. URI [/resources/other_error] -> [500 INTERNAL_SERVER_ERROR]
+        iii. URI [/resources/other_error] -> [408 REQUEST_TIMEOUT]
