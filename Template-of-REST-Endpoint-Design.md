@@ -10,3 +10,7 @@
   - Details about required operations over the data storage
   - READ => No need to use DB transactions 
   - WRITE => You have to use DB transactions, check [@Transactional](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/transaction/annotation/Transactional.html) 
+
+***
+
+**`Hint:`** Nice to check [this](https://en.wikipedia.org/wiki/Data_type) regarding data types.
