@@ -6,6 +6,10 @@
   - Body: SavedEmployee `{id: int32, name: text, title: text}`
   - HttpStatus: 200
 
+[Example from Backend System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java#L40)
+
+[Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L21)
+
 ***
 
 - GET  /v2/employees
