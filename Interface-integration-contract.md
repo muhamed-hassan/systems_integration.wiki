@@ -3,14 +3,14 @@
 ***
 ***
 
-### [GET](https://github.com/muhamed-hassan/system_integration_poc/wiki/GET) 
+### [Operations Using GET](https://github.com/muhamed-hassan/system_integration_poc/wiki/GET) 
 
 ***
 
-### [POST](https://github.com/muhamed-hassan/system_integration_poc/wiki/POST)
+### [Operations Using POST](https://github.com/muhamed-hassan/system_integration_poc/wiki/POST)
 
 ***
 
-### [DELETE](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)
+### [Operations Using DELETE](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)
 
 TODO ...
