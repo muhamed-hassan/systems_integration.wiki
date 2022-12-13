@@ -1,10 +1,20 @@
 ### Run backend system:
-`./mvnw clean package spring-boot:run`
+
+* Using Terminal: `./mvnw clean package spring-boot:run` 
+
+**OR**
+
+* Using IDE: Launch the app using the [**`main()`**](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/Launcher.java#L9)
 
 ***
 
 ### Run client system:
-`./mvnw clean package spring-boot:run`
+
+* Using Terminal: `./mvnw clean package spring-boot:run`
+
+**OR**
+
+* Using IDE: Launch the app using the [**`main()`**](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/Launcher.java#L9)
 
 ***
 
