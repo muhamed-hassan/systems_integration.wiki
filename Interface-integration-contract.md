@@ -15,4 +15,4 @@
 
 ***
 
-### [Operations Using PATCH](...)
+### [Operations Using PATCH](https://github.com/muhamed-hassan/system_integration_poc/wiki/PATCH)
