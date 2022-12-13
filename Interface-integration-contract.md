@@ -11,6 +11,8 @@
 
 ***
 
-### [Operations Using DELETE](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)
+### [Operations Using DELETE](https://github.com/muhamed-hassan/system_integration_poc/wiki/DELETE)
 
-TODO ...
+***
+
+### [Operations Using PATCH](...)
