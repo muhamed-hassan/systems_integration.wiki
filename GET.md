@@ -11,9 +11,9 @@
   - Body: SavedEmployee `{id: int32, name: text, title: text}`
   - HttpStatus: 200
 
-[Example from Backend System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java#L40)
+Backend-System::EmployeeControllerV2.findById()
 
-[Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L21)
+Client-System::BaseClientV2.getSingle()
 
 ***
 
@@ -30,6 +30,10 @@
 
 [Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L26)
 
+Backend-System::EmployeeControllerV2.findById()
+
+Client-System::BaseClientV2.getSingle()
+
 ***
 
 - GET  /v2/employees/client_error
@@ -43,6 +47,10 @@
 [Example from Backend System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java#L66)
 
 [Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L31)
+
+Backend-System::EmployeeControllerV2.findById()
+
+Client-System::BaseClientV2.getSingle()
 
 ***
 
@@ -58,6 +66,10 @@
 
 [Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L31)
 
+Backend-System::EmployeeControllerV2.findById()
+
+Client-System::BaseClientV2.getSingle()
+
 ***
 
 - GET  /v2/employees/other_error
@@ -71,3 +83,7 @@
 [Example from Backend System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java#L76)
 
 [Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L31)
+
+Backend-System::EmployeeControllerV2.findById()
+
+Client-System::BaseClientV2.getSingle()
