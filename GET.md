@@ -26,13 +26,9 @@ Client-System::BaseClientV2.getSingle()
   - Body: List of SavedEmployee `[{id: int32, name: text, title: text}, ...]`
   - HttpStatus: 200
 
-[Example from Backend System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java#L50)
+Backend-System::EmployeeControllerV2.findByPage()
 
-[Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L26)
-
-Backend-System::EmployeeControllerV2.findById()
-
-Client-System::BaseClientV2.getSingle()
+Client-System::BaseClientV2.getList()
 
 ***
 
@@ -44,13 +40,9 @@ Client-System::BaseClientV2.getSingle()
   - Body: NONE
   - HttpStatus: 400
 
-[Example from Backend System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java#L66)
+Backend-System::EmployeeControllerV2.doClientErrorWithGET()
 
-[Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L31)
-
-Backend-System::EmployeeControllerV2.findById()
-
-Client-System::BaseClientV2.getSingle()
+Client-System::BaseClientV2.getWithError()
 
 ***
 
@@ -62,13 +54,9 @@ Client-System::BaseClientV2.getSingle()
   - Body: NONE
   - HttpStatus: 500
 
-[Example from Backend System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java#L71)
+Backend-System::EmployeeControllerV2.doServerErrorWithGET()
 
-[Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L31)
-
-Backend-System::EmployeeControllerV2.findById()
-
-Client-System::BaseClientV2.getSingle()
+Client-System::BaseClientV2.getWithError()
 
 ***
 
@@ -80,10 +68,6 @@ Client-System::BaseClientV2.getSingle()
   - Body: NONE
   - HttpStatus: 408
 
-[Example from Backend System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java#L76)
+Backend-System::EmployeeControllerV2.doOtherErrorWithGET()
 
-[Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L31)
-
-Backend-System::EmployeeControllerV2.findById()
-
-Client-System::BaseClientV2.getSingle()
+Client-System::BaseClientV2.getWithError()
