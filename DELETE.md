@@ -11,9 +11,9 @@
   - Body: NONE
   - HttpStatus: 204 
 
-[Example from Backend System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java#L112)
+Backend-System::EmployeeControllerV2.deleteById()
 
-[Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L44)
+Client-System::BaseClientV2.delete()
 
 ***
 
@@ -25,9 +25,9 @@
   - Body: NONE
   - HttpStatus: 400
 
-[Example from Backend System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java#L118)
+Backend-System::EmployeeControllerV2.doClientErrorWithDELETE()
 
-[Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L44)
+Client-System::BaseClientV2.delete()
 
 ***
 
@@ -39,9 +39,9 @@
   - Body: NONE
   - HttpStatus: 500
 
-[Example from Backend System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java#L123)
+Backend-System::EmployeeControllerV2.doServerErrorWithDELETE()
 
-[Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L44)
+Client-System::BaseClientV2.delete()
 
 ***
 
@@ -53,6 +53,6 @@
   - Body: NONE
   - HttpStatus: 408
 
-[Example from Backend System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java#L128)
+Backend-System::EmployeeControllerV2.doOtherErrorWithDELETE()
 
-[Example from Client System](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java#L44)
+Client-System::BaseClientV2.delete()
