@@ -13,7 +13,7 @@
 
 Backend-System::EmployeeControllerV2.findById()
 
-Client-System::BaseClientV2.getSingle()
+Client-System::BaseClientV2.get()
 
 ***
 
@@ -28,7 +28,7 @@ Client-System::BaseClientV2.getSingle()
 
 Backend-System::EmployeeControllerV2.findByPage()
 
-Client-System::BaseClientV2.getList()
+Client-System::BaseClientV2.get()
 
 ***
 
@@ -42,7 +42,7 @@ Client-System::BaseClientV2.getList()
 
 Backend-System::EmployeeControllerV2.doServerErrorWithGET()
 
-Client-System::BaseClientV2.getWithError()
+Client-System::BaseClientV2.get()
 
 ***
 
@@ -56,4 +56,4 @@ Client-System::BaseClientV2.getWithError()
 
 Backend-System::EmployeeControllerV2.doOtherErrorWithGET()
 
-Client-System::BaseClientV2.getWithError()
+Client-System::BaseClientV2.get()
