@@ -5,8 +5,7 @@
 
 - GET  /v2/employees/{id}
 - Request:
-  - Body: 
-    - NONE
+  - Body: NONE
 - Response:
   - Body: SavedEmployee `{id: int32, name: text, title: text}`
   - HttpStatus: 200
@@ -20,8 +19,7 @@ Client-System::BaseClientV2.get()
 - GET  /v2/employees
 - Request:
   - Query String: pageNumber=pageNumberValue[int32]&pageSize=pageSizeValue[int32]
-  - Body: 
-    - NONE
+  - Body: NONE
 - Response:
   - Body: List of SavedEmployee `[{id: int32, name: text, title: text}, ...]`
   - HttpStatus: 200
@@ -34,8 +32,7 @@ Client-System::BaseClientV2.get()
 
 - GET  /v2/employees/server_error
 - Request:
-  - Body: 
-    - NONE
+  - Body: NONE
 - Response:
   - Body: {"error": "forced exception => doServerErrorWithGET()"}
   - HttpStatus: 500
@@ -48,8 +45,7 @@ Client-System::BaseClientV2.get()
 
 - GET  /v2/employees/other_error
 - Request:
-  - Body: 
-    - NONE
+  - Body: NONE
 - Response:
   - Body: NONE
   - HttpStatus: 408
