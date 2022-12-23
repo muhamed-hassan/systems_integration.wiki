@@ -34,7 +34,7 @@ Client-System::BaseClientV2.get()
 - Request:
   - Body: NONE
 - Response:
-  - Body: {"error": "forced exception => doServerErrorWithGET()"}
+  - Body: `{"error": "forced exception => doServerErrorWithGET()"}`
   - HttpStatus: 500
 
 Backend-System::EmployeeControllerV2.doServerErrorWithGET()
