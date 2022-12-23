@@ -5,8 +5,7 @@
 
 - DELETE  /v2/employees/{id}
 - Request:
-  - Body: 
-    - NONE
+  - Body: NONE
 - Response:
   - Body: NONE
   - HttpStatus: 204 
@@ -19,8 +18,7 @@ Client-System::BaseClientV2.delete()
 
 - DELETE  /v2/employees/server_error
 - Request:
-  - Body: 
-    - NONE
+  - Body: NONE
 - Response:
   - Body: `{"error": "forced exception => doServerErrorWithDELETE()"}`
   - HttpStatus: 500
@@ -33,8 +31,7 @@ Client-System::BaseClientV2.delete()
 
 - DELETE  /v2/employees/other_error
 - Request:
-  - Body: 
-    - NONE
+  - Body: NONE
 - Response:
   - Body: NONE
   - HttpStatus: 408
