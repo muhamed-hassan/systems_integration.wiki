@@ -17,26 +17,12 @@ Client-System::BaseClientV2.delete()
 
 ***
 
-- DELETE  /v2/employees/client_error
-- Request:
-  - Body: 
-    - NONE
-- Response:
-  - Body: NONE
-  - HttpStatus: 400
-
-Backend-System::EmployeeControllerV2.doClientErrorWithDELETE()
-
-Client-System::BaseClientV2.delete()
-
-***
-
 - DELETE  /v2/employees/server_error
 - Request:
   - Body: 
     - NONE
 - Response:
-  - Body: NONE
+  - Body: `{"error": "forced exception => doServerErrorWithDELETE()"}`
   - HttpStatus: 500
 
 Backend-System::EmployeeControllerV2.doServerErrorWithDELETE()
