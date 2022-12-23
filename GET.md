@@ -32,26 +32,12 @@ Client-System::BaseClientV2.getList()
 
 ***
 
-- GET  /v2/employees/client_error
-- Request:
-  - Body: 
-    - NONE
-- Response:
-  - Body: NONE
-  - HttpStatus: 400
-
-Backend-System::EmployeeControllerV2.doClientErrorWithGET()
-
-Client-System::BaseClientV2.getWithError()
-
-***
-
 - GET  /v2/employees/server_error
 - Request:
   - Body: 
     - NONE
 - Response:
-  - Body: NONE
+  - Body: {"error": "forced exception => doServerErrorWithGET()"}
   - HttpStatus: 500
 
 Backend-System::EmployeeControllerV2.doServerErrorWithGET()
