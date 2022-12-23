@@ -17,26 +17,12 @@ Client-System::BaseClientV2.post()
 
 ***
 
-- POST  /v2/employees/client_error
-- Request:
-  - Body: 
-    - NewEmployee `{name: text, title: text}`
-- Response:
-  - Body: NONE
-  - HttpStatus: 400
-
-Backend-System::EmployeeControllerV2.doClientErrorWithPOST()
-
-Client-System::BaseClientV2.post()
-
-***
-
 - POST  /v2/employees/server_error
 - Request:
   - Body: 
     - NewEmployee `{name: text, title: text}`
 - Response:
-  - Body: NONE
+  - Body: `{"error": "forced exception => doServerErrorWithPOST()"}`
   - HttpStatus: 500
 
 Backend-System::EmployeeControllerV2.doServerErrorWithPOST()
