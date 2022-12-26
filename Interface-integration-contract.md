@@ -6,4 +6,4 @@
 
 * [Operations Using DELETE](https://github.com/muhamed-hassan/system_integration_poc/wiki/DELETE)
 
-* [Operations Using PUT](https://github.com/muhamed-hassan/system_integration_poc/wiki/PATCH)
+* [Operations Using PUT](https://github.com/muhamed-hassan/system_integration_poc/wiki/PUT)
