@@ -26,7 +26,7 @@
         ii. URI [/resources/other_error] -> [408 REQUEST_TIMEOUT]
 ### PUT [204 NO_CONTENT -> SUCCESS]
     a. request to change data over backend side that holds a new state of this data inside its payload
-        i. URI [/resources]
+        i. URI [/resources/{idOfResource}]
     b. requests to mimc system errors
         i. URI [/resources/server_error] -> [500 INTERNAL_SERVER_ERROR]
         ii. URI [/resources/other_error] -> [408 REQUEST_TIMEOUT]
