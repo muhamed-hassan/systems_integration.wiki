@@ -7,11 +7,11 @@
 
 **Client-System::BaseClientV2.put()**
 
-- PUT  /v2/employees/{id}
+- PUT  `/v2/employees/{id}`
 - Request:
   - Body: NewEmployee `{name: text, title: text}`
   - Request Headers:
-    - Content-Type: application/json
+    - Content-Type: `application/json`
 - Response:
   - Body: NONE
   - HttpStatus: 204 
@@ -22,11 +22,11 @@
 
 **Client-System::BaseClientV2.put()**
 
-- PUT  /v2/employees/server_error
+- PUT  `/v2/employees/server_error`
 - Request:
   - Body: NewEmployee `{name: text, title: text}`
   - Request Headers:
-    - Content-Type: application/json
+    - Content-Type: `application/json`
 - Response:
   - Body: `{"error": "forced exception => doServerErrorWithPUT()"}`
   - HttpStatus: 500
@@ -37,11 +37,11 @@
 
 **Client-System::BaseClientV2.put()**
 
-- PUT  /v2/employees/other_error
+- PUT  `/v2/employees/other_error`
 - Request:
   - Body: NewEmployee `{name: text, title: text}`
   - Request Headers:
-    - Content-Type: application/json
+    - Content-Type: `application/json`
 - Response:
   - Body: NONE
   - HttpStatus: 408
