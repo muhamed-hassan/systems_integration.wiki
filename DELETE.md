@@ -7,7 +7,7 @@
 
 **Client-System::BaseClientV2.delete()**
 
-- DELETE  /v2/employees/{id}
+- DELETE  `/v2/employees/{id}`
 - Request:
   - Body: NONE
 - Response:
@@ -20,7 +20,7 @@
 
 **Client-System::BaseClientV2.delete()**
 
-- DELETE  /v2/employees/server_error
+- DELETE  `/v2/employees/server_error`
 - Request:
   - Body: NONE
 - Response:
@@ -33,7 +33,7 @@
 
 **Client-System::BaseClientV2.delete()**
 
-- DELETE  /v2/employees/other_error
+- DELETE  `/v2/employees/other_error`
 - Request:
   - Body: NONE
 - Response:
