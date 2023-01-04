@@ -3,6 +3,10 @@
 ***
 ***
 
+**Backend-System::EmployeeControllerV2.save()**
+
+**Client-System::BaseClientV2.post()**
+
 - POST  /v2/employees
 - Request:
   - Body: NewEmployee `{name: text, title: text}`
@@ -12,11 +16,11 @@
   - Body: NONE
   - HttpStatus: 201 
 
-Backend-System::EmployeeControllerV2.save()
-
-Client-System::BaseClientV2.post()
-
 ***
+
+**Backend-System::EmployeeControllerV2.doServerErrorWithPOST()**
+
+**Client-System::BaseClientV2.post()**
 
 - POST  /v2/employees/server_error
 - Request:
@@ -27,11 +31,11 @@ Client-System::BaseClientV2.post()
   - Body: `{"error": "forced exception => doServerErrorWithPOST()"}`
   - HttpStatus: 500
 
-Backend-System::EmployeeControllerV2.doServerErrorWithPOST()
-
-Client-System::BaseClientV2.post()
-
 ***
+
+**Backend-System::EmployeeControllerV2.doOtherErrorWithPOST()**
+
+**Client-System::BaseClientV2.post()**
 
 - POST  /v2/employees/other_error
 - Request:
@@ -41,7 +45,3 @@ Client-System::BaseClientV2.post()
 - Response:
   - Body: NONE
   - HttpStatus: 408
-
-Backend-System::EmployeeControllerV2.doOtherErrorWithPOST()
-
-Client-System::BaseClientV2.post()
