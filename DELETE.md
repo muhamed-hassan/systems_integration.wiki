@@ -3,6 +3,10 @@
 ***
 ***
 
+**Backend-System::EmployeeControllerV2.deleteById()**
+
+**Client-System::BaseClientV2.delete()**
+
 - DELETE  /v2/employees/{id}
 - Request:
   - Body: NONE
@@ -10,11 +14,11 @@
   - Body: NONE
   - HttpStatus: 204 
 
-Backend-System::EmployeeControllerV2.deleteById()
-
-Client-System::BaseClientV2.delete()
-
 ***
+
+**Backend-System::EmployeeControllerV2.doServerErrorWithDELETE()**
+
+**Client-System::BaseClientV2.delete()**
 
 - DELETE  /v2/employees/server_error
 - Request:
@@ -23,11 +27,11 @@ Client-System::BaseClientV2.delete()
   - Body: `{"error": "forced exception => doServerErrorWithDELETE()"}`
   - HttpStatus: 500
 
-Backend-System::EmployeeControllerV2.doServerErrorWithDELETE()
-
-Client-System::BaseClientV2.delete()
-
 ***
+
+**Backend-System::EmployeeControllerV2.doOtherErrorWithDELETE()**
+
+**Client-System::BaseClientV2.delete()**
 
 - DELETE  /v2/employees/other_error
 - Request:
@@ -35,7 +39,3 @@ Client-System::BaseClientV2.delete()
 - Response:
   - Body: NONE
   - HttpStatus: 408
-
-Backend-System::EmployeeControllerV2.doOtherErrorWithDELETE()
-
-Client-System::BaseClientV2.delete()
