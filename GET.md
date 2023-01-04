@@ -7,7 +7,7 @@
 
 **Client-System::BaseClientV2.get()**
 
-- GET  /v2/employees/{id}
+- GET  `/v2/employees/{id}`
 - Request:
   - Body: NONE
 - Response:
@@ -20,9 +20,9 @@
 
 **Client-System::BaseClientV2.get()**
 
-- GET  /v2/employees
+- GET  `/v2/employees`
 - Request:
-  - Query String: pageNumber=pageNumberValue[int32]&pageSize=pageSizeValue[int32]
+  - Query String: `pageNumber=pageNumberValue[int32]&pageSize=pageSizeValue[int32]`
   - Body: NONE
 - Response:
   - Body: List of SavedEmployee `[{id: int32, name: text, title: text}, ...]`
@@ -34,7 +34,7 @@
 
 **Client-System::BaseClientV2.get()**
 
-- GET  /v2/employees/server_error
+- GET  `/v2/employees/server_error`
 - Request:
   - Body: NONE
 - Response:
@@ -47,7 +47,7 @@
 
 **Client-System::BaseClientV2.get()**
 
-- GET  /v2/employees/other_error
+- GET  `/v2/employees/other_error`
 - Request:
   - Body: NONE
 - Response:
