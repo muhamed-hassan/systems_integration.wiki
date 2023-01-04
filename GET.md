@@ -3,6 +3,10 @@
 ***
 ***
 
+**Backend-System::EmployeeControllerV2.findById()**
+
+**Client-System::BaseClientV2.get()**
+
 - GET  /v2/employees/{id}
 - Request:
   - Body: NONE
@@ -10,11 +14,11 @@
   - Body: SavedEmployee `{id: int32, name: text, title: text}`
   - HttpStatus: 200
 
-Backend-System::EmployeeControllerV2.findById()
-
-Client-System::BaseClientV2.get()
-
 ***
+
+**Backend-System::EmployeeControllerV2.findByPage()**
+
+**Client-System::BaseClientV2.get()**
 
 - GET  /v2/employees
 - Request:
@@ -24,11 +28,11 @@ Client-System::BaseClientV2.get()
   - Body: List of SavedEmployee `[{id: int32, name: text, title: text}, ...]`
   - HttpStatus: 200
 
-Backend-System::EmployeeControllerV2.findByPage()
-
-Client-System::BaseClientV2.get()
-
 ***
+
+**Backend-System::EmployeeControllerV2.doServerErrorWithGET()**
+
+**Client-System::BaseClientV2.get()**
 
 - GET  /v2/employees/server_error
 - Request:
@@ -37,11 +41,11 @@ Client-System::BaseClientV2.get()
   - Body: `{"error": "forced exception => doServerErrorWithGET()"}`
   - HttpStatus: 500
 
-Backend-System::EmployeeControllerV2.doServerErrorWithGET()
-
-Client-System::BaseClientV2.get()
-
 ***
+
+**Backend-System::EmployeeControllerV2.doOtherErrorWithGET()**
+
+**Client-System::BaseClientV2.get()**
 
 - GET  /v2/employees/other_error
 - Request:
@@ -49,7 +53,3 @@ Client-System::BaseClientV2.get()
 - Response:
   - Body: NONE
   - HttpStatus: 408
-
-Backend-System::EmployeeControllerV2.doOtherErrorWithGET()
-
-Client-System::BaseClientV2.get()
