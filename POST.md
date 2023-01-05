@@ -7,6 +7,7 @@
 
 **Client-System::BaseClientV2.post()**
 
+- Controller: `EmployeeControllerV2`
 - POST  `/v2/employees`
 - Request:
   - Body: NewEmployee `{name: text, title: text}`
@@ -22,6 +23,7 @@
 
 **Client-System::BaseClientV2.post()**
 
+- Controller: `EmployeeControllerV2`
 - POST  `/v2/employees/server_error`
 - Request:
   - Body: NewEmployee `{name: text, title: text}`
@@ -37,6 +39,7 @@
 
 **Client-System::BaseClientV2.post()**
 
+- Controller: `EmployeeControllerV2`
 - POST  `/v2/employees/other_error`
 - Request:
   - Body: NewEmployee `{name: text, title: text}`
