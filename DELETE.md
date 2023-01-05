@@ -7,6 +7,7 @@
 
 **Client-System::BaseClientV2.delete()**
 
+- Controller: `EmployeeControllerV2`
 - DELETE  `/v2/employees/{id}`
 - Request:
   - Body: NONE
@@ -20,6 +21,7 @@
 
 **Client-System::BaseClientV2.delete()**
 
+- Controller: `EmployeeControllerV2`
 - DELETE  `/v2/employees/server_error`
 - Request:
   - Body: NONE
@@ -33,6 +35,7 @@
 
 **Client-System::BaseClientV2.delete()**
 
+- Controller: `EmployeeControllerV2`
 - DELETE  `/v2/employees/other_error`
 - Request:
   - Body: NONE
