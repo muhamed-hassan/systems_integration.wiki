@@ -7,6 +7,7 @@
 
 **Client-System::BaseClientV2.get()**
 
+- Controller: `EmployeeControllerV2`
 - GET  `/v2/employees/{id}`
 - Request:
   - Body: NONE
@@ -20,6 +21,7 @@
 
 **Client-System::BaseClientV2.get()**
 
+- Controller: `EmployeeControllerV2`
 - GET  `/v2/employees`
 - Request:
   - Query String: `pageNumber=pageNumberValue[int32]&pageSize=pageSizeValue[int32]`
@@ -34,6 +36,7 @@
 
 **Client-System::BaseClientV2.get()**
 
+- Controller: `EmployeeControllerV2`
 - GET  `/v2/employees/server_error`
 - Request:
   - Body: NONE
@@ -47,6 +50,7 @@
 
 **Client-System::BaseClientV2.get()**
 
+- Controller: `EmployeeControllerV2`
 - GET  `/v2/employees/other_error`
 - Request:
   - Body: NONE
