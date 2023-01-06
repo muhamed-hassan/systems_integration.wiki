@@ -12,6 +12,8 @@
   - Details about required operations over the data storage
   - READ => No need to use DB transactions 
   - WRITE => You have to use a DB transaction. [**`Hint`**](https://github.com/muhamed-hassan/system_integration_poc/wiki/DB-WRITE%5BTX%5D)
+- Semi data storage WRITE using [message brokers](https://en.wikipedia.org/wiki/Message_broker)
+  - WRITE => You have to produce a message to a message broker to be processed later.
 
 ***
 
