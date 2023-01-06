@@ -2,10 +2,10 @@
 - [HttpMethod](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)  Endpoint-URI **[`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestMapping.html)**
 - [Request:](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_syntax)
   - [Query String](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestParam.html) if any: `Key_1=value_1& ..& Key_N=value_N`
-  - [Body](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestBody.html) if any: `{fieldName_1: fieldDataType_1, .., fieldName_N: fieldDataType_N}` OR NONE **[`Hint`](https://en.wikipedia.org/wiki/JSON)**
+  - [Body](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestBody.html) if any: `{fieldName_1: fieldDataType_1, .., fieldName_N: fieldDataType_N}` **[`Hint`](https://en.wikipedia.org/wiki/JSON)**
   - [Headers](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields) if any: as a list
 - [Response:](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Response_syntax)
-  - [Body](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/ResponseEntity.html) if any: `{fieldName_1: fieldDataType_1, .., fieldName_N: fieldDataType_N}` OR NONE **[`Hint`](https://en.wikipedia.org/wiki/JSON)**
+  - [Body](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/ResponseEntity.html) if any: `{fieldName_1: fieldDataType_1, .., fieldName_N: fieldDataType_N}` **[`Hint`](https://en.wikipedia.org/wiki/JSON)**
   - [Headers](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields) if any: as a list
   - [HttpStatus:](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/ResponseEntity.html) [HttpStatusNumber](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) 
 - Data storage READ/ WRITE[[TX](https://en.wikipedia.org/wiki/Database_transaction)] [**`Hint`**](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/)
