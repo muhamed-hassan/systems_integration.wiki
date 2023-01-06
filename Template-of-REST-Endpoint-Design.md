@@ -1,4 +1,4 @@
-- Controller: `ControllerName`
+- Controller: `ControllerName` **[`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html)**
 - [HttpMethod](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)  Endpoint-URI **[`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestMapping.html)**
 - [Request:](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_syntax)
   - [Query String](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestParam.html) if any: `Key_1=value_1& ..& Key_N=value_N`
