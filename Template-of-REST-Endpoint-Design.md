@@ -5,9 +5,9 @@
   - [Body](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestBody.html) if any: `{fieldName_1: fieldDataType_1, .., fieldName_N: fieldDataType_N}` OR NONE **[`Hint`](https://en.wikipedia.org/wiki/JSON)**
   - [Headers](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields) if any: as a list
 - [Response:](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Response_syntax)
-  - Body if any: `{fieldName_1: fieldDataType_1, .., fieldName_N: fieldDataType_N}` OR NONE **[`Hint`](https://en.wikipedia.org/wiki/JSON)**
+  - [Body](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/ResponseEntity.html) if any: `{fieldName_1: fieldDataType_1, .., fieldName_N: fieldDataType_N}` OR NONE **[`Hint`](https://en.wikipedia.org/wiki/JSON)**
   - [Headers](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields) if any: as a list
-  - HttpStatus: [HttpStatusNumber](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) 
+  - [HttpStatus:](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/ResponseEntity.html) [HttpStatusNumber](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) 
 - Data storage READ/ WRITE[[TX](https://en.wikipedia.org/wiki/Database_transaction)]
   - Details about required operations over the data storage
   - READ => No need to use DB transactions 
