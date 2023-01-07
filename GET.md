@@ -42,9 +42,9 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ***
 
-**Backend-System::EmployeeControllerV2.findByPage()**
+### [`Backend-System::EmployeeControllerV2.findByPage()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java)
 
-**Client-System::BaseClientV2.get()**
+### [`Client-System::BaseClientV2.get()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
 - Controller: `EmployeeControllerV2`
 - GET  `/v2/employees`
@@ -57,9 +57,9 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ***
 
-**Backend-System::EmployeeControllerV2.doServerErrorWithGET()**
+### [`Backend-System::EmployeeControllerV2.doServerErrorWithGET()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java)
 
-**Client-System::BaseClientV2.get()**
+### [`Client-System::BaseClientV2.get()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
 - Controller: `EmployeeControllerV2`
 - GET  `/v2/employees/server_error`
@@ -71,9 +71,9 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ***
 
-**Backend-System::EmployeeControllerV2.doOtherErrorWithGET()**
+### [`Backend-System::EmployeeControllerV2.doOtherErrorWithGET()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java)
 
-**Client-System::BaseClientV2.get()**
+### [`Client-System::BaseClientV2.get()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
 - Controller: `EmployeeControllerV2`
 - GET  `/v2/employees/other_error`
