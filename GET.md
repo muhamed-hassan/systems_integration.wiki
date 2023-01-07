@@ -9,10 +9,12 @@
 
 - Controller: `EmployeeControllerV2`
 - GET  `/v2/employees/{id}`
+  - id => int32
 - Request:
-  - Body: NONE
+  - Headers:
+    - Accept: `application/json`
 - Response:
-  - Body: SavedEmployee `{id: int32, name: text, title: text}`
+  - Body: `{id: int32, name: text, title: text}`
   - HttpStatus: 200
 
 ***
