@@ -61,7 +61,7 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 > **Endpoint request example:**
 
 ```
-
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v2/employees?pageNumber=1&pageSize=10
 ```
 
 > **Endpoint response example:**
