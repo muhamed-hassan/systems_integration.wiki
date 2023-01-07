@@ -55,6 +55,18 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
   - Body: List of SavedEmployee `[{id: int32, name: text, title: text}, ...]`
   - HttpStatus: 200
 
+> **Endpoint request example:**
+
+```
+
+```
+
+> **Endpoint response example:**
+
+```
+
+```
+
 ***
 
 ### [`Backend-System::EmployeeControllerV2.doServerErrorWithGET()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java)
@@ -69,6 +81,18 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
   - Body: `{"error": "forced exception => doServerErrorWithGET()"}`
   - HttpStatus: 500
 
+> **Endpoint request example:**
+
+```
+
+```
+
+> **Endpoint response example:**
+
+```
+
+```
+
 ***
 
 ### [`Backend-System::EmployeeControllerV2.doOtherErrorWithGET()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java)
@@ -82,3 +106,15 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 - Response:
   - Body: NONE
   - HttpStatus: 408
+
+> **Endpoint request example:**
+
+```
+
+```
+
+> **Endpoint response example:**
+
+```
+
+```
