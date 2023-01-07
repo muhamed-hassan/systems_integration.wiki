@@ -50,8 +50,8 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 - GET  `/v2/employees`
 - Request:
   - Query String: `pageNumber=pageNumberValue&pageSize=pageSizeValue`
-    - pageNumber => int32
-    - pageSize => int32
+    - pageNumber (Where **pageNumber** starts from 1) => int32
+    - pageSize (Where **pageNumber** starts from 1) => int32
   - Headers:
     - Accept: `application/json`
 - Response:
