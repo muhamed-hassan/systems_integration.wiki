@@ -49,10 +49,13 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 - Controller: `EmployeeControllerV2`
 - GET  `/v2/employees`
 - Request:
-  - Query String: `pageNumber=pageNumberValue[int32]&pageSize=pageSizeValue[int32]`
-  - Body: NONE
+  - Query String: `pageNumber=pageNumberValue&pageSize=pageSizeValue`
+    - pageNumber => int32
+    - pageSize => int32
+  - Headers:
+    - Accept: `application/json`
 - Response:
-  - Body: List of SavedEmployee `[{id: int32, name: text, title: text}, ...]`
+  - Body: `[{id: int32, name: text, title: text}, ...]`
   - HttpStatus: 200
 
 > **Endpoint request example:**
