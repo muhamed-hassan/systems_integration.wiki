@@ -2,6 +2,10 @@
 
 ***
 
+# Examples using various HTTP-Verbs based on [RMM](https://github.com/muhamed-hassan/rmm)
+
+***
+
 ### GET [200 OK -> SUCCESS]
     a. request to fetch data
         i. URI [/resources/{idOfResource}]
