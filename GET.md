@@ -137,11 +137,21 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 > **Endpoint request example:**
 
 ```
-
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v2/employees/other_error
 ```
 
 > **Endpoint response example:**
 
 ```
+> GET /v2/employees/other_error HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.83.1
+> Accept: application/json
+>
 
+< HTTP/1.1 408 Request Timeout
+< Server: Apache-Coyote/1.1
+< Content-Length: 0
+< Date: Sun, 08 Jan 2023 07:07:32 GMT
+< Connection: close
 ```
