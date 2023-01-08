@@ -90,21 +90,34 @@ curl --verbose --header "Accept: application/json" --request GET -G -d 'pageNumb
 - Controller: `EmployeeControllerV2`
 - GET  `/v2/employees/server_error`
 - Request:
-  - Body: NONE
+  - Headers:
+    - Accept: `application/json`
 - Response:
-  - Body: `{"error": "forced exception => doServerErrorWithGET()"}`
+  - Body: `{error: text}`
   - HttpStatus: 500
 
 > **Endpoint request example:**
 
 ```
-
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/v2/employees/server_error
 ```
 
 > **Endpoint response example:**
 
 ```
+> GET /v2/employees/server_error HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.83.1
+> Accept: application/json
+>
 
+< HTTP/1.1 500 Internal Server Error
+< Server: Apache-Coyote/1.1
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Sun, 08 Jan 2023 06:58:33 GMT
+< Connection: close
+< {"error":"forced exception => doServerErrorWithGET()"}
 ```
 
 ***
