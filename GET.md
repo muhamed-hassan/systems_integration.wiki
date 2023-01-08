@@ -129,9 +129,9 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 - Controller: `EmployeeControllerV2`
 - GET  `/v2/employees/other_error`
 - Request:
-  - Body: NONE
+  - Headers:
+    - Accept: `application/json`
 - Response:
-  - Body: NONE
   - HttpStatus: 408
 
 > **Endpoint request example:**
