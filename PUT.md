@@ -11,7 +11,7 @@
 
 - Controller: `EmployeeControllerV2`
 - PUT  `/v2/employees/{id}`
-  - id => int32
+  - id (Where it starts from 1) => unsigned int32
 - Request:
   - Body: `{name: text, title: text}`
   - Headers:
@@ -51,7 +51,7 @@ curl --verbose --data '{ "name": "john smith", "title": "HR Officer" }' --header
 
 - Controller: `EmployeeControllerV2`
 - PUT  `/v2/employees/{id}`
-  - id => int32
+  - id (Where it starts from 1) => unsigned int32
 - Request:
   - Body: `{name: text, title: text}`
   - Headers:
