@@ -11,12 +11,12 @@
 
 - Controller: `EmployeeControllerV2`
 - PUT  `/v2/employees/{id}`
+  - id => int32
 - Request:
-  - Body: NewEmployee `{name: text, title: text}`
-  - Request Headers:
+  - Body: `{name: text, title: text}`
+  - Headers:
     - Content-Type: `application/json`
 - Response:
-  - Body: NONE
   - HttpStatus: 204 
 
 > **Endpoint request example:**
@@ -41,13 +41,13 @@
 
 - Controller: `EmployeeControllerV2`
 - PUT  `/v2/employees/{id}`
+  - id => int32
 - Request:
-  - Body: NewEmployee `{name: text, title: text}`
-  - Request Headers:
+  - Body: `{name: text, title: text}`
+  - Headers:
     - Content-Type: `application/json`
 - Response:
-  - Body: NONE
-  - HttpStatus: 204 
+  - HttpStatus: 400
 
 > **Endpoint request example:**
 
@@ -70,11 +70,11 @@
 - Controller: `EmployeeControllerV2`
 - PUT  `/v2/employees/server_error`
 - Request:
-  - Body: NewEmployee `{name: text, title: text}`
-  - Request Headers:
+  - Body: `{name: text, title: text}`
+  - Headers:
     - Content-Type: `application/json`
 - Response:
-  - Body: `{"error": "forced exception => doServerErrorWithPUT()"}`
+  - Body: `{error: text}`
   - HttpStatus: 500
 
 > **Endpoint request example:**
@@ -98,11 +98,10 @@
 - Controller: `EmployeeControllerV2`
 - PUT  `/v2/employees/other_error`
 - Request:
-  - Body: NewEmployee `{name: text, title: text}`
-  - Request Headers:
+  - Body: `{name: text, title: text}`
+  - Headers:
     - Content-Type: `application/json`
 - Response:
-  - Body: NONE
   - HttpStatus: 408
 
 > **Endpoint request example:**
