@@ -9,10 +9,9 @@
 
 - Controller: `EmployeeControllerV2`
 - DELETE  `/v2/employees/{id}`
+  - id => int32
 - Request:
-  - Body: NONE
 - Response:
-  - Body: NONE
   - HttpStatus: 204 
 
 > **Endpoint request example:**
@@ -36,9 +35,8 @@
 - Controller: `EmployeeControllerV2`
 - DELETE  `/v2/employees/server_error`
 - Request:
-  - Body: NONE
 - Response:
-  - Body: `{"error": "forced exception => doServerErrorWithDELETE()"}`
+  - Body: `{error: text}`
   - HttpStatus: 500
 
 > **Endpoint request example:**
@@ -62,9 +60,7 @@
 - Controller: `EmployeeControllerV2`
 - DELETE  `/v2/employees/other_error`
 - Request:
-  - Body: NONE
 - Response:
-  - Body: NONE
   - HttpStatus: 408
 
 > **Endpoint request example:**
