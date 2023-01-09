@@ -3,6 +3,8 @@
 ***
 ***
 
+## Happy Scenario:
+
 ### [`Backend-System::EmployeeControllerV2.save()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java)
 
 ### [`Client-System::BaseClientV2.post()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
@@ -40,6 +42,8 @@ curl --verbose --data '{ "name": "john smith", "title": "HR Officer" }' --header
 ```
 
 ***
+
+## Negative Scenario:
 
 ### [`Backend-System::EmployeeControllerV2.save()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java)
 
@@ -131,11 +135,10 @@ curl --verbose --data '{ "name": "john smith", "title": "HR Officer" }' --header
 - Controller: `EmployeeControllerV2`
 - POST  `/v2/employees/other_error`
 - Request:
-  - Body: NewEmployee `{name: text, title: text}`
-  - Request Headers:
+  - Body: `{name: text, title: text}`
+  - Headers:
     - Content-Type: `application/json`
 - Response:
-  - Body: NONE
   - HttpStatus: 408
 
 > **Endpoint request example:**
