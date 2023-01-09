@@ -9,14 +9,14 @@
 
 ### [`Client-System::BaseClientV2.put()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
-- Controller: `EmployeeControllerV2`
-- PUT  `/v2/employees/{id}`
+- **Controller:** `EmployeeControllerV2`
+- **PUT**  `/v2/employees/{id}`
   - id (Where it starts from 1) => unsigned int32
-- Request:
+- **Request:**
   - Body: `{name: text, title: text}`
   - Headers:
     - Content-Type: `application/json`
-- Response:
+- **Response:**
   - HttpStatus: 204 
 
 > **Endpoint request example:**
@@ -49,14 +49,14 @@ curl --verbose --data '{ "name": "john smith", "title": "HR Officer" }' --header
 
 ### [`Client-System::BaseClientV2.put()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
-- Controller: `EmployeeControllerV2`
-- PUT  `/v2/employees/{id}`
+- **Controller:** `EmployeeControllerV2`
+- **PUT**  `/v2/employees/{id}`
   - id (Where it starts from 1) => unsigned int32
-- Request:
+- **Request:**
   - Body: `{name: text, title: text}`
   - Headers:
     - Content-Type: `application/json`
-- Response:
+- **Response:**
   - HttpStatus: 400
 
 > **Endpoint request example:**
@@ -91,13 +91,13 @@ curl --verbose --data '{ "name": "", "title": "HR Officer" }' --header "Content-
 
 ### [`Client-System::BaseClientV2.put()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
-- Controller: `EmployeeControllerV2`
-- PUT  `/v2/employees/server_error`
-- Request:
+- **Controller:** `EmployeeControllerV2`
+- **PUT**  `/v2/employees/server_error`
+- **Request:**
   - Body: `{name: text, title: text}`
   - Headers:
     - Content-Type: `application/json`
-- Response:
+- **Response:**
   - Body: `{error: text}`
   - HttpStatus: 500
 
