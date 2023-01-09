@@ -7,11 +7,11 @@
 
 ### [`Client-System::BaseClientV2.delete()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
-- Controller: `EmployeeControllerV2`
-- DELETE  `/v2/employees/{id}`
+- **Controller:** `EmployeeControllerV2`
+- **DELETE**  `/v2/employees/{id}`
   - id (Where it starts from 1) => unsigned int32
-- Request:
-- Response:
+- **Request:**
+- **Response:**
   - HttpStatus: 204 
 
 > **Endpoint request example:**
@@ -40,10 +40,10 @@ curl --verbose --request DELETE http://localhost:8080/v2/employees/1
 
 ### [`Client-System::BaseClientV2.delete()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
-- Controller: `EmployeeControllerV2`
-- DELETE  `/v2/employees/server_error`
-- Request:
-- Response:
+- **Controller:** `EmployeeControllerV2`
+- **DELETE**  `/v2/employees/server_error`
+- **Request:**
+- **Response:**
   - Body: `{error: text}`
   - HttpStatus: 500
 
