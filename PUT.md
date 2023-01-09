@@ -17,6 +17,18 @@
   - Body: NONE
   - HttpStatus: 204 
 
+> **Endpoint request example:**
+
+```
+
+```
+
+> **Endpoint response example:**
+
+```
+
+```
+
 ***
 
 **Backend-System::EmployeeControllerV2.doServerErrorWithPUT()**
@@ -33,6 +45,18 @@
   - Body: `{"error": "forced exception => doServerErrorWithPUT()"}`
   - HttpStatus: 500
 
+> **Endpoint request example:**
+
+```
+
+```
+
+> **Endpoint response example:**
+
+```
+
+```
+
 ***
 
 **Backend-System::EmployeeControllerV2.doOtherErrorWithPUT()**
@@ -48,3 +72,15 @@
 - Response:
   - Body: NONE
   - HttpStatus: 408
+
+> **Endpoint request example:**
+
+```
+
+```
+
+> **Endpoint response example:**
+
+```
+
+```
