@@ -9,13 +9,13 @@
 
 ### [`Client-System::BaseClientV2.post()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
-- Controller: `EmployeeControllerV2`
-- POST  `/v2/employees`
-- Request:
+- **Controller:** `EmployeeControllerV2`
+- **POST**  `/v2/employees`
+- **Request:**
   - Body: `{name: text, title: text}`
   - Headers:
     - Content-Type: `application/json`
-- Response:
+- **Response:**
   - HttpStatus: 201 
 
 > **Endpoint request example:**
@@ -49,13 +49,13 @@ curl --verbose --data '{ "name": "john smith", "title": "HR Officer" }' --header
 
 ### [`Client-System::BaseClientV2.post()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
-- Controller: `EmployeeControllerV2`
-- POST  `/v2/employees`
-- Request:
+- **Controller:** `EmployeeControllerV2`
+- **POST**  `/v2/employees`
+- **Request:**
   - Body: `{name: text, title: text}`
   - Headers:
     - Content-Type: `application/json`
-- Response:
+- **Response:**
   - HttpStatus: 400
 
 > **Endpoint request example:**
@@ -90,13 +90,13 @@ curl --verbose --data '{ "name": "", "title": "HR Officer" }' --header "Content-
 
 ### [`Client-System::BaseClientV2.post()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
-- Controller: `EmployeeControllerV2`
-- POST  `/v2/employees/server_error`
-- Request:
+- **Controller:** `EmployeeControllerV2`
+- **POST**  `/v2/employees/server_error`
+- **Request:**
   - Body: `{name: text, title: text}`
   - Headers:
     - Content-Type: `application/json`
-- Response:
+- **Response:**
   - Body: `{error: text}`
   - HttpStatus: 500
 
