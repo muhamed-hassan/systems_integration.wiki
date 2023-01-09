@@ -7,13 +7,13 @@
 
 ### [`Client-System::BaseClientV2.get()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
-- Controller: `EmployeeControllerV2`
-- GET  `/v2/employees/{id}`
+- **Controller:** `EmployeeControllerV2`
+- **GET**  `/v2/employees/{id}`
   - id (Where it starts from 1) => unsigned int32
-- Request:
+- **Request:**
   - Headers:
     - Accept: `application/json`
-- Response:
+- **Response:**
   - Body: `{id: unsigned int32, name: text, title: text}`
   - HttpStatus: 200
 
@@ -46,15 +46,15 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 
 ### [`Client-System::BaseClientV2.get()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
-- Controller: `EmployeeControllerV2`
-- GET  `/v2/employees`
-- Request:
+- **Controller:** `EmployeeControllerV2`
+- **GET**  `/v2/employees`
+- **Request:**
   - Query String: `pageNumber=pageNumberValue&pageSize=pageSizeValue`
     - pageNumber (Where it starts from 1) => unsigned int32
     - pageSize (Where it starts from 1) => unsigned int32
   - Headers:
     - Accept: `application/json`
-- Response:
+- **Response:**
   - Body: `[{id: unsigned int32, name: text, title: text}, ...]`
   - HttpStatus: 200
 
@@ -87,12 +87,12 @@ curl --verbose --header "Accept: application/json" --request GET -G -d 'pageNumb
 
 ### [`Client-System::BaseClientV2.get()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
-- Controller: `EmployeeControllerV2`
-- GET  `/v2/employees/server_error`
-- Request:
+- **Controller:** `EmployeeControllerV2`
+- **GET**  `/v2/employees/server_error`
+- **Request:**
   - Headers:
     - Accept: `application/json`
-- Response:
+- **Response:**
   - Body: `{error: text}`
   - HttpStatus: 500
 
