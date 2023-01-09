@@ -17,7 +17,9 @@
   - Headers:
     - Content-Type: `application/json`
 - **Response:**
-  - HttpStatus: 204 
+  - HttpStatus: 204
+- **Data storage WRITE:**
+  - Update employee using it's id 
 
 > **Endpoint request example:**
 
@@ -58,6 +60,8 @@ curl --verbose --data '{ "name": "john smith", "title": "HR Officer" }' --header
     - Content-Type: `application/json`
 - **Response:**
   - HttpStatus: 400
+- **Data storage WRITE:**
+  - Update employee using it's id while violating it's model validation requirements
 
 > **Endpoint request example:**
 
