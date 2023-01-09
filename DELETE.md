@@ -14,7 +14,7 @@
 - **Response:**
   - HttpStatus: 204 
 - **Data storage WRITE:**
-  - Delete element by id
+  - Delete employee by id
 
 > **Endpoint request example:**
 
