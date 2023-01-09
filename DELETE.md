@@ -86,11 +86,21 @@ curl --verbose --request DELETE http://localhost:8080/v2/employees/server_error
 > **Endpoint request example:**
 
 ```
-
+curl --verbose --request DELETE http://localhost:8080/v2/employees/other_error
 ```
 
 > **Endpoint response example:**
 
 ```
+> DELETE /v2/employees/other_error HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.83.1
+> Accept: */*
+>
 
+< HTTP/1.1 408 Request Timeout
+< Server: Apache-Coyote/1.1
+< Content-Length: 0
+< Date: Mon, 09 Jan 2023 06:55:07 GMT
+< Connection: close
 ```
