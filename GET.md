@@ -16,6 +16,8 @@
 - **Response:**
   - Body: `{id: unsigned int32, name: text, title: text}`
   - HttpStatus: 200
+- **Data storage READ:**
+  - Find employee by id
 
 > **Endpoint request example:**
 
@@ -57,6 +59,8 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 - **Response:**
   - Body: `[{id: unsigned int32, name: text, title: text}, ...]`
   - HttpStatus: 200
+- **Data storage READ:**
+  - Find a defined list of employees using pagination
 
 > **Endpoint request example:**
 
