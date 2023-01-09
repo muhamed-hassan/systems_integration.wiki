@@ -3,9 +3,9 @@
 ***
 ***
 
-**Backend-System::EmployeeControllerV2.deleteById()**
+### [`Backend-System::EmployeeControllerV2.deleteById()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java)
 
-**Client-System::BaseClientV2.delete()**
+### [`Client-System::BaseClientV2.delete()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
 - Controller: `EmployeeControllerV2`
 - DELETE  `/v2/employees/{id}`
@@ -17,9 +17,9 @@
 
 ***
 
-**Backend-System::EmployeeControllerV2.doServerErrorWithDELETE()**
+### [`Backend-System::EmployeeControllerV2.doServerErrorWithDELETE()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java)
 
-**Client-System::BaseClientV2.delete()**
+### [`Client-System::BaseClientV2.delete()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
 - Controller: `EmployeeControllerV2`
 - DELETE  `/v2/employees/server_error`
@@ -31,9 +31,9 @@
 
 ***
 
-**Backend-System::EmployeeControllerV2.doOtherErrorWithDELETE()**
+### [`Backend-System::EmployeeControllerV2.doOtherErrorWithDELETE()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java)
 
-**Client-System::BaseClientV2.delete()**
+### [`Client-System::BaseClientV2.delete()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
 
 - Controller: `EmployeeControllerV2`
 - DELETE  `/v2/employees/other_error`
