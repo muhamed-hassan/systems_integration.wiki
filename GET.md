@@ -9,7 +9,7 @@
 
 - Controller: `EmployeeControllerV2`
 - GET  `/v2/employees/{id}`
-  - id => int32
+  - id => unsigned int32
 - Request:
   - Headers:
     - Accept: `application/json`
@@ -50,12 +50,12 @@ curl --verbose --header "Accept: application/json" --request GET http://localhos
 - GET  `/v2/employees`
 - Request:
   - Query String: `pageNumber=pageNumberValue&pageSize=pageSizeValue`
-    - pageNumber (Where **pageNumber** starts from 1) => int32
-    - pageSize (Where **pageSize** starts from 1) => int32
+    - pageNumber (Where **pageNumber** starts from 1) => unsigned int32
+    - pageSize (Where **pageSize** starts from 1) => unsigned int32
   - Headers:
     - Accept: `application/json`
 - Response:
-  - Body: `[{id: int32, name: text, title: text}, ...]`
+  - Body: `[{id: unsigned int32, name: text, title: text}, ...]`
   - HttpStatus: 200
 
 > **Endpoint request example:**
