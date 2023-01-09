@@ -89,23 +89,37 @@ curl --verbose --data '{ "name": "", "title": "HR Officer" }' --header "Content-
 - Controller: `EmployeeControllerV2`
 - POST  `/v2/employees/server_error`
 - Request:
-  - Body: NewEmployee `{name: text, title: text}`
-  - Request Headers:
+  - Body: `{name: text, title: text}`
+  - Headers:
     - Content-Type: `application/json`
 - Response:
-  - Body: `{"error": "forced exception => doServerErrorWithPOST()"}`
+  - Body: `{error: text}`
   - HttpStatus: 500
 
 > **Endpoint request example:**
 
 ```
-
+curl --verbose --data '{ "name": "john smith", "title": "HR Officer" }' --header "Content-Type: application/json" --request POST http://localhost:8080/v2/employees/server_error
 ```
 
 > **Endpoint response example:**
 
 ```
+> POST /v2/employees/server_error HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.83.1
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 47
+>
 
+< HTTP/1.1 500 Internal Server Error
+< Server: Apache-Coyote/1.1
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Mon, 09 Jan 2023 06:15:59 GMT
+< Connection: close
+< {"error":"forced exception => doServerErrorWithPOST()"}
 ```
 
 ***
