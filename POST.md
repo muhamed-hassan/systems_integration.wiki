@@ -141,11 +141,23 @@ curl --verbose --data '{ "name": "john smith", "title": "HR Officer" }' --header
 > **Endpoint request example:**
 
 ```
-
+curl --verbose --data '{ "name": "john smith", "title": "HR Officer" }' --header "Content-Type: application/json" --request POST http://localhost:8080/v2/employees/other_error
 ```
 
 > **Endpoint response example:**
 
 ```
+> POST /v2/employees/other_error HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.83.1
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 47
+>
 
+< HTTP/1.1 408 Request Timeout
+< Server: Apache-Coyote/1.1
+< Content-Length: 0
+< Date: Mon, 09 Jan 2023 06:20:09 GMT
+< Connection: close
 ```
