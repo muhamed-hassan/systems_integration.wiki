@@ -9,7 +9,7 @@
 
 - Controller: `EmployeeControllerV2`
 - DELETE  `/v2/employees/{id}`
-  - id => int32
+  - id (Where it starts from 1) => unsigned int32
 - Request:
 - Response:
   - HttpStatus: 204 
