@@ -10,12 +10,23 @@
 - Controller: `EmployeeControllerV2`
 - POST  `/v2/employees`
 - Request:
-  - Body: NewEmployee `{name: text, title: text}`
-  - Request Headers:
+  - Body: `{name: text, title: text}`
+  - Headers:
     - Content-Type: `application/json`
 - Response:
-  - Body: NONE
   - HttpStatus: 201 
+
+> **Endpoint request example:**
+
+```
+
+```
+
+> **Endpoint response example:**
+
+```
+
+```
 
 ***
 
