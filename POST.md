@@ -17,6 +17,8 @@
     - Content-Type: `application/json`
 - **Response:**
   - HttpStatus: 201 
+- **Data storage WRITE:**
+  - Save new employee
 
 > **Endpoint request example:**
 
@@ -57,6 +59,8 @@ curl --verbose --data '{ "name": "john smith", "title": "HR Officer" }' --header
     - Content-Type: `application/json`
 - **Response:**
   - HttpStatus: 400
+- **Data storage WRITE:**
+  - Save new employee which violates model validation requirements
 
 > **Endpoint request example:**
 
