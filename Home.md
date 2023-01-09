@@ -1,10 +1,8 @@
-# Nice to check this [`valuable reference`](https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html) upon need according to the use cases on hand.
+Nice to check this [`valuable reference`](https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html) upon need according to the use cases on hand.
 
 ***
 
-# Examples using various HTTP-Verbs based on [RMM](https://github.com/muhamed-hassan/rmm)
-
-***
+Examples using various HTTP-Verbs based on [RMM](https://github.com/muhamed-hassan/rmm)
 
 ```
 - GET [200 OK -> SUCCESS]
