@@ -14,7 +14,7 @@
   - Headers:
     - Accept: `application/json`
 - Response:
-  - Body: `{id: int32, name: text, title: text}`
+  - Body: `{id: unsigned int32, name: text, title: text}`
   - HttpStatus: 200
 
 > **Endpoint request example:**
