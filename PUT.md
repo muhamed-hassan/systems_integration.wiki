@@ -126,30 +126,3 @@ curl --verbose --data '{ "name": "john smith", "title": "HR Officer" }' --header
 < Connection: close
 < {"error":"forced exception => doServerErrorWithPUT()"}
 ```
-
-***
-
-### [`Backend-System::EmployeeControllerV2.doOtherErrorWithPUT()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/interfaces/rest/controllers/EmployeeControllerV2.java)
-
-### [`Client-System::BaseClientV2.put()`](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java)
-
-- Controller: `EmployeeControllerV2`
-- PUT  `/v2/employees/other_error`
-- Request:
-  - Body: `{name: text, title: text}`
-  - Headers:
-    - Content-Type: `application/json`
-- Response:
-  - HttpStatus: 408
-
-> **Endpoint request example:**
-
-```
-
-```
-
-> **Endpoint response example:**
-
-```
-
-```
