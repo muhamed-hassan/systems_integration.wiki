@@ -14,7 +14,7 @@ Examples using various HTTP-Verbs based on [RMM](https://github.com/muhamed-hass
             - `sort` [is part of UI presentation concern and it's better not to be included in this context]
     c. request to mimic server error
         i. URI [/resources/server_error] -> [500 INTERNAL_SERVER_ERROR]
-- POST [201 CREATED -> SUCCESS] with location header of the created resource [/resources/{idOfResource}] in case of future interest
+- POST [201 CREATED -> SUCCESS]
     a. request to create new data over backend side that holds a data inside its payload
         i. URI [/resources]
     b. request to mimic server error
