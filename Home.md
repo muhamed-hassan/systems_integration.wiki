@@ -6,7 +6,7 @@ Examples using various HTTP-Verbs based on [RMM](https://github.com/muhamed-hass
 
 ```
 - GET [200 OK -> SUCCESS]
-    a. request to fetch data
+    a. request to fetch 1 element using its id
         i. URI [/resources/{idOfResource}]
     b. request to fetch sized data with query string usage
         i. URI [/resources?pageNumber=pageNumberValue&pageSize=pageSizeValue]
@@ -15,17 +15,17 @@ Examples using various HTTP-Verbs based on [RMM](https://github.com/muhamed-hass
     c. request to mimic server error
         i. URI [/resources/server_error] -> [500 INTERNAL_SERVER_ERROR]
 - POST [201 CREATED -> SUCCESS]
-    a. request to create new data over backend side that holds a data inside its payload
+    a. request to create a new element over backend side
         i. URI [/resources]
     b. request to mimic server error
         i. URI [/resources/server_error] -> [500 INTERNAL_SERVER_ERROR]
 - DELETE [204 NO_CONTENT -> SUCCESS]
-    a. request to delete data over backend side
+    a. request to delete an existing 1 element over backend side using its id
         i. URI [/resources/{idOfResource}]
     b. request to mimic server error
         i. URI [/resources/server_error] -> [500 INTERNAL_SERVER_ERROR]
 - PUT [204 NO_CONTENT -> SUCCESS]
-    a. request to change data over backend side that holds a new state of this data inside its payload
+    a. request to update an existing 1 element over backend side using its id
         i. URI [/resources/{idOfResource}]
     b. request to mimic server error
         i. URI [/resources/server_error] -> [500 INTERNAL_SERVER_ERROR]
