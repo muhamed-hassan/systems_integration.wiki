@@ -2,8 +2,9 @@
 - **[HttpMethod](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)**  Endpoint-URI [`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestMapping.html)
 - **[Request:](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_syntax)** [`Hint`](https://en.wikipedia.org/wiki/Media_type)
   - [Query String](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestParam.html) if any: `key_1=value_1& ..& key_N=value_N`
-    - key => data type
-    - and so on ...
+    - key_1 => data type
+    - ..
+    - key_N => data type
   - [Body](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestBody.html) if any: `{fieldName_1: fieldDataType_1, .., fieldName_N: fieldDataType_N}` [`Hint`](https://en.wikipedia.org/wiki/JSON)
     - Validation requirement per field if any: as a list
   - [Headers](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields): as a list
