@@ -1,3 +1,7 @@
+![geometry](https://user-images.githubusercontent.com/17825804/221249419-2aec79b5-be79-4af0-91f2-09efce73ddbf.jpg)
+
+***
+
 Nice to check this [valuable reference](https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html) upon need according to the use cases on hand.
 
 ***
