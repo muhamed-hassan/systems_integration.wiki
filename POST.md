@@ -13,8 +13,9 @@
 - **POST**  `/v2/employees`
 - **Request:**
   - Body: `{name: text, title: text}`
-    - `name` is required
-    - `title` is required 
+    - Constraints:
+      - `name` is required
+      - `title` is required 
   - Headers:
     - Content-Type: `application/json`
 - **Response:**
@@ -57,8 +58,9 @@ curl --verbose --data '{ "name": "john smith", "title": "HR Officer" }' --header
 - **POST**  `/v2/employees`
 - **Request:**
   - Body: `{name: text, title: text}`
-    - `name` is required
-    - `title` is required
+    - Constraints:
+      - `name` is required
+      - `title` is required
   - Headers:
     - Content-Type: `application/json`
 - **Response:**
