@@ -14,8 +14,9 @@
   - id (Where it starts from 1) => unsigned int32
 - **Request:**
   - Body: `{name: text, title: text}`
-    - `name` is required
-    - `title` is required
+    - Constraints:
+      - `name` is required
+      - `title` is required
   - Headers:
     - Content-Type: `application/json`
 - **Response:**
@@ -58,8 +59,9 @@ curl --verbose --data '{ "name": "john smith", "title": "HR Officer" }' --header
   - id (Where it starts from 1) => unsigned int32
 - **Request:**
   - Body: `{name: text, title: text}`
-    - `name` is required
-    - `title` is required
+    - Constraints:
+      - `name` is required
+      - `title` is required
   - Headers:
     - Content-Type: `application/json`
 - **Response:**
