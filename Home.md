@@ -2,8 +2,8 @@
 
 ***
 
-### Prerequisites:
-* [CRUD operations example using a RESTful Web Service](https://github.com/muhamed-hassan/customer-service-api)
+### Prerequisite:
+[CRUD operations example using a RESTful Web Service](https://github.com/muhamed-hassan/customer-service-api)
 
 ***
 
@@ -11,7 +11,7 @@ Nice to check this [valuable reference](https://www.enterpriseintegrationpattern
 
 ***
 
-Examples using various HTTP-Verbs based on [RMM](https://github.com/muhamed-hassan/rmm)
+### Examples using various HTTP-Verbs based on [RMM](https://github.com/muhamed-hassan/rmm)
 
 ```
 - GET [200 OK -> SUCCESS]
