@@ -39,3 +39,7 @@ Nice to check this [valuable reference](https://www.enterpriseintegrationpattern
     b. request to mimic server error
         i. URI [/resources/server_error] -> [500 INTERNAL_SERVER_ERROR]
 ```
+
+***
+
+To get more visibility, you can use this awesome 😍 command_line-tool [CURL](https://curl.se/docs/manpage.html)
