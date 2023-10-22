@@ -42,4 +42,12 @@ Nice to check this [valuable reference](https://www.enterpriseintegrationpattern
 
 ***
 
+### Usages:
+
+* Useful in [asynchronous](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) processing in action as having scheduled-jobs to do certain things.
+
+* Also it can be used in android-apps that acts as a client-system to the backend-system and this form considered a synchronous one.
+
+***
+
 To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
