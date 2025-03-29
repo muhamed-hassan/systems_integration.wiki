@@ -1,6 +1,6 @@
-# [2 Apps from different systems boundaries:](https://www.enterpriseintegrationpatterns.com/patterns/messaging/EncapsulatedSynchronousIntegration.html)
+# 2 Apps from different systems boundaries:
 
-![](https://github.com/muhamed-hassan/system_integration_poc/blob/master/docs/systems_integration_architecture.png)
+![XXX](https://github.com/muhamed-hassan/system_integration_poc/blob/master/docs/systems_integration_architecture.png)
 
 ***
 
