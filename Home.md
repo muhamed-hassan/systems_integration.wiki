@@ -1,14 +1,10 @@
-![geometry](https://user-images.githubusercontent.com/17825804/221249419-2aec79b5-be79-4af0-91f2-09efce73ddbf.jpg)
-
-***
-
-### Prerequisite:
+# Prerequisite:
 
 [CRUD operations example using a RESTful Web Service](https://github.com/muhamed-hassan/customer-service-api)
 
 ***
 
-### Examples using various HTTP-Verbs based on [RMM](https://github.com/muhamed-hassan/rmm)
+# Examples using various HTTP-Verbs based on [RMM](https://github.com/muhamed-hassan/rmm)
 
 ```
 - GET [200 OK -> SUCCESS]
@@ -39,7 +35,7 @@
 
 ***
 
-### Usages:
+# Usages:
 
 * Useful in [asynchronous](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) processing in action as having scheduled-jobs to do certain things.
 
@@ -48,7 +44,3 @@
 ***
 
 To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
-
-***
-
-![Vector-495300389-2-1](https://user-images.githubusercontent.com/17825804/221248963-cc1094ea-c448-46c4-b625-096c13a84417.png)
