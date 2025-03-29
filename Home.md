@@ -3,11 +3,8 @@
 ***
 
 ### Prerequisite:
+
 [CRUD operations example using a RESTful Web Service](https://github.com/muhamed-hassan/customer-service-api)
-
-***
-
-Nice to check this [valuable reference](https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html) upon need according to the use cases on hand.
 
 ***
 
