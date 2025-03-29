@@ -1,4 +1,4 @@
-### Run backend system using the command prompt: `./mvnw clean package spring-boot:run`
+### Run backend system using the command prompt: `mvn clean package spring-boot:run`
 
 ![image](https://user-images.githubusercontent.com/17825804/232203059-db52b67a-0041-4223-9f02-ec29ece9ae41.png)
 
