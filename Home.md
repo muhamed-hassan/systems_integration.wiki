@@ -4,6 +4,8 @@
 
 [CRUD operations example using a RESTful Web Service](https://github.com/muhamed-hassan/customer-service-api)
 
+Add this [3rd party library](https://github.com/muhamed-hassan/java-http-client) into your **pom.xml** of the **client-system**
+
 ***
 
 # Examples using various HTTP-Verbs based on [RMM](https://github.com/muhamed-hassan/rmm)
