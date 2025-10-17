@@ -1,3 +1,5 @@
+![001](https://github.com/user-attachments/assets/6d4dd14b-9fb6-4494-89ab-de92fe1b6b93)
+
 # [GET](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) 
 
 ***
