@@ -1,3 +1,5 @@
+![9QJCoO](https://github.com/user-attachments/assets/37a241ac-66a0-4f49-8250-1d27ab7d3ae8)
+
 # [PUT](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)
 
 ***
