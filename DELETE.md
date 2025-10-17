@@ -1,3 +1,5 @@
+![0Zb5z3](https://github.com/user-attachments/assets/3f177a44-2f64-405e-9af7-febebba0a4e7)
+
 # [DELETE](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)
 
 ***
