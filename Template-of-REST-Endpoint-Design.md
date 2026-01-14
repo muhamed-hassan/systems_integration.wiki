@@ -1,6 +1,6 @@
 ![the_last_knight_of_the_ruined_throne_by_socialgatheringstar_di8xi91-414w-2x](https://github.com/user-attachments/assets/bf8f1b7d-0836-4522-8677-db0de51b4243)
 
-- **Controller:** `ControllerName` [`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html)
+- **Controller / Client:** `ControllerName / ClientName` [`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html)
 - **[HttpMethod](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)** Endpoint-URI [`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestMapping.html)
 - **[Request:](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_syntax)**
   - [Query string](https://en.wikipedia.org/wiki/Query_string) if any: `key_1=value_1& ..& key_N=value_N` [`Hint`](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestParam.html)
