@@ -2,8 +2,6 @@
 
 # Prerequisite:
 
-[CRUD operations example using a RESTful Web Service](https://github.com/muhamed-hassan/customer-service-api)
-
 Add this [3rd party library](https://github.com/muhamed-hassan/java-http-client) into your **pom.xml** of the **client-system**
 
 ***
@@ -39,11 +37,13 @@ Add this [3rd party library](https://github.com/muhamed-hassan/java-http-client)
 
 ***
 
-# Usages:
+# Use cases:
 
-* Useful in [asynchronous](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) processing in action as having scheduled-jobs to do certain things.
+* [Asynchronous](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) processing as using the [`client-system`](https://github.com/muhamed-hassan/system_integration_poc/tree/master/client_system) in:
+  - scheduled-jobs **`OR`**
+  - messaging
 
-* Also it can be used in android-apps that acts as a client-system to the backend-system and this form considered a synchronous one.
+* Synchronous processing as using the [`client-system`](https://github.com/muhamed-hassan/system_integration_poc/tree/master/client_system) in android-apps.
 
 ***
 
