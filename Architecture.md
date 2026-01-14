@@ -1,6 +1,3 @@
 # Integration between 2 backend systems in an asynchronous manner:
 
-# 2 Apps from different systems boundaries:
-
-![XXX](https://github.com/muhamed-hassan/system_integration_poc/blob/master/docs/systems_integration_architecture.png)
-
+![systems_integration_architecture](https://github.com/user-attachments/assets/96c3560c-d43a-42af-823d-bfedb3488e0d)
