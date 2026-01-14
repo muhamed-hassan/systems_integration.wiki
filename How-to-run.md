@@ -1,8 +1,11 @@
 # Run backend system using:
 
-**`IDE:`** Launch the app using the [**`main()`**](https://github.com/muhamed-hassan/system_integration_poc/blob/master/backend_system/src/main/java/poc/Launcher.java)
-
-![image](https://user-images.githubusercontent.com/17825804/232203059-db52b67a-0041-4223-9f02-ec29ece9ae41.png)
+```
+cd backend_system
+mvn clean package
+cd target
+java -jar backend_system-1.0.jar 
+```
 
 ***
 ***
