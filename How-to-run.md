@@ -3,8 +3,7 @@
 ```
 cd backend_system
 mvn clean package
-cd target
-java -jar backend_system-1.0.jar 
+java -jar target\backend_system-1.0.jar 
 ```
 
 ***
@@ -15,6 +14,5 @@ java -jar backend_system-1.0.jar
 ```
 cd client_system
 mvn clean package
-cd target
-java -jar client_system-1.0.jar 
+java -jar target\client_system-1.0.jar 
 ```
