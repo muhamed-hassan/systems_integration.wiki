@@ -1,4 +1,4 @@
-# Run [backend system](https://github.com/muhamed-hassan/systems_integration/tree/master/backend_system) using:
+# Run backend-system using:
 
 ```
 cd backend_system
@@ -9,7 +9,7 @@ java -jar target\backend_system-1.0.jar
 ***
 ***
 
-# Run [client system](https://github.com/muhamed-hassan/systems_integration/tree/master/client_system) using:
+# Run client-system using:
 
 ```
 cd client_system
