@@ -4,7 +4,7 @@
 ***
 
 - **Controller:** `EmployeeController`
-- **POST**  `/employees`
+- **POST** `/employees`
 - **Request:**
   - Body: `{name: text, title: text}`
     - Constraints:
@@ -15,7 +15,7 @@
 - **Response:**
   - HttpStatus: 201 
 - **Data storage WRITE:**
-  - Save new employee
+  - Create employee
 
 > **Endpoint request example:**
 
