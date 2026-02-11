@@ -1,12 +1,12 @@
 # [HTTP-Verbs:](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)
 
-* [Operations using GET](https://github.com/muhamed-hassan/systems_integration/wiki/GET) 
-
 * [Operations using POST](https://github.com/muhamed-hassan/systems_integration/wiki/POST)
 
-* [Operations using DELETE](https://github.com/muhamed-hassan/systems_integration/wiki/DELETE)
+* [Operations using GET](https://github.com/muhamed-hassan/systems_integration/wiki/GET) 
 
 * [Operations using PUT](https://github.com/muhamed-hassan/systems_integration/wiki/PUT)
+
+* [Operations using DELETE](https://github.com/muhamed-hassan/systems_integration/wiki/DELETE)
 
 ***
 
