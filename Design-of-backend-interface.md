@@ -6,7 +6,7 @@
 
 * [Update employee endpoint](https://github.com/muhamed-hassan/systems_integration/wiki/Backend-%E2%80%90-Update-employee-endpoint)
 
-* [Operations using DELETE](https://github.com/muhamed-hassan/systems_integration/wiki/DELETE)
+* [Delete employee endpoint](https://github.com/muhamed-hassan/systems_integration/wiki/Backend-%E2%80%90-Delete-employee-endpoint)
 
 ***
 
