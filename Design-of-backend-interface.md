@@ -1,6 +1,6 @@
 # [HTTP-Verbs:](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)
 
-* [Operations using POST](https://github.com/muhamed-hassan/systems_integration/wiki/POST)
+* [Create employee endpoint](https://github.com/muhamed-hassan/systems_integration/wiki/Backend-%E2%80%90-Create-employee-endpoint)
 
 * [Operations using GET](https://github.com/muhamed-hassan/systems_integration/wiki/GET) 
 
