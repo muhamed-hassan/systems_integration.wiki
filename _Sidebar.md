@@ -1,6 +1,6 @@
 * [Architecture](https://github.com/muhamed-hassan/systems_integration/wiki/Architecture)
 
-* [Backend interface design (RESTful web service)](https://github.com/muhamed-hassan/systems_integration/wiki/REST-endpoints-design)
+* [Backend interface design](https://github.com/muhamed-hassan/systems_integration/wiki/)
 
 * Client integration with the backend design
 
