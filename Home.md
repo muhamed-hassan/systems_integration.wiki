@@ -31,11 +31,11 @@ Add this [3rd party library](https://github.com/muhamed-hassan/java-http-client)
 
 # Use cases:
 
-* [Asynchronous](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) processing as using the [`client-system`](https://github.com/muhamed-hassan/system_integration_poc/tree/master/client_system) in:
+* [Asynchronous](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) processing as using the [`client-system`](https://github.com/muhamed-hassan/systems_integration/tree/master/client_system) in:
   - scheduled-jobs **`OR`**
   - messaging
 
-* Synchronous processing as using the [`client-system`](https://github.com/muhamed-hassan/system_integration_poc/tree/master/client_system) in android-apps.
+* Synchronous processing as using the [`client-system`](https://github.com/muhamed-hassan/systems_integration/tree/master/client_system) in android-apps.
 
 ***
 
