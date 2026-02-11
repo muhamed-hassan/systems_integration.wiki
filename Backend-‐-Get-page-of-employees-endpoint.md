@@ -4,7 +4,7 @@
 ***
 
 - **Controller:** `EmployeeController`
-- **GET**  `/employees`
+- **GET**  `/employees?pageIndex=pageIndexValue`
 - **Request:**
   - Query String: `pageIndex=pageIndexValue`
     - pageIndex (Where it starts from 0) => unsigned int32
