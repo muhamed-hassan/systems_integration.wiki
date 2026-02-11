@@ -2,7 +2,9 @@
 
 * [Create employee endpoint](https://github.com/muhamed-hassan/systems_integration/wiki/Backend-%E2%80%90-Create-employee-endpoint)
 
-* [Operations using GET](https://github.com/muhamed-hassan/systems_integration/wiki/GET) 
+* [Get single employee endpoint](https://github.com/muhamed-hassan/systems_integration/wiki/Backend-%E2%80%90-Get-single-employee-endpoint)
+
+* [Get page of employees endpoint]()
 
 * [Update employee endpoint](https://github.com/muhamed-hassan/systems_integration/wiki/Backend-%E2%80%90-Update-employee-endpoint)
 
