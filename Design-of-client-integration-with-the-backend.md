@@ -2,6 +2,8 @@ DNS of the restful web service in the backend: `localhost:8080`
 
 ***
 
+# Client: `EmployeeClient`
+
 * [Create employee](https://github.com/muhamed-hassan/systems_integration/wiki/Client-%E2%80%90-Create-employee)
 
 * [Get single employee](https://github.com/muhamed-hassan/systems_integration/wiki/Client-%E2%80%90-Get-single-employee)
