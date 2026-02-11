@@ -1,6 +1,6 @@
 * [Architecture](https://github.com/muhamed-hassan/systems_integration/wiki/Architecture)
 
-* [Design of backend interface](https://github.com/muhamed-hassan/systems_integration/wiki/Backend-interface-design)
+* [Design of backend interface](https://github.com/muhamed-hassan/systems_integration/wiki/)
 
 * Design of client integration with the backend
 
