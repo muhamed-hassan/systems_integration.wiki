@@ -1,4 +1,4 @@
-# [HTTP-Verbs:](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)
+# Endpoints:
 
 * [Create employee endpoint](https://github.com/muhamed-hassan/systems_integration/wiki/Backend-%E2%80%90-Create-employee-endpoint)
 
