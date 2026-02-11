@@ -24,7 +24,7 @@ Add this [3rd party library](https://github.com/muhamed-hassan/java-http-client)
         i. URI [/resources/{idOfResource}]
     b. request to fetch sized data with query string usage
         i. URI [/resources?pageIndex=pageIndexValue]
-            - `pageNumber`: numbering will start from 0 and will act as a cursor over the requested data
+            - `pageIndex`: numbering will start from 0 and will act as a cursor over the requested data
             - **Page size** is added as a configuration value in both backend and frontend sides
 - PUT [204 NO_CONTENT -> SUCCESS]
     a. request to update an existing 1 element over backend side using its id
