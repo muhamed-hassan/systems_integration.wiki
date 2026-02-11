@@ -5,7 +5,7 @@
 Add this [3rd party library](https://github.com/muhamed-hassan/java-http-client) into your **pom.xml** of the **client-system**
   - ```
     <dependency>
-        <groupId>com.lib.integration</groupId>
+        <groupId>lib</groupId>
         <artifactId>java-http-client</artifactId>
         <version>1.0</version>
     </dependency>
