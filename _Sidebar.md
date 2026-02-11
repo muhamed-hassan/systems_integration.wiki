@@ -1,7 +1,7 @@
 * [Architecture](https://github.com/muhamed-hassan/systems_integration/wiki/Architecture)
 
-* [Backend interface design](https://github.com/muhamed-hassan/systems_integration/wiki/Backend-interface-design)
+* [Design of backend interface](https://github.com/muhamed-hassan/systems_integration/wiki/Backend-interface-design)
 
-* Client integration with the backend design
+* Design of client integration with the backend
 
 * [How to run](https://github.com/muhamed-hassan/systems_integration/wiki/How-to-run)
