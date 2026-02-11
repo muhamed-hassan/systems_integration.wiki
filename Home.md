@@ -13,29 +13,6 @@ Add this [3rd party library](https://github.com/muhamed-hassan/java-http-client)
 
 ***
 
-# Examples using various HTTP-Verbs based on [RMM](https://github.com/muhamed-hassan/rmm)
-
-```
-- POST [201 CREATED -> SUCCESS]
-    a. request to create a new element over backend side
-        i. URI [/resources]
-- GET [200 OK -> SUCCESS]
-    a. request to fetch 1 element using its id
-        i. URI [/resources/{idOfResource}]
-    b. request to fetch sized data with query string usage
-        i. URI [/resources?pageIndex=pageIndexValue]
-            - `pageIndex`: numbering will start from 0 and will act as a cursor over the requested data
-            - **Page size** is added as a configuration value in both backend and frontend sides
-- PUT [204 NO_CONTENT -> SUCCESS]
-    a. request to update an existing 1 element over backend side using its id
-        i. URI [/resources/{idOfResource}]
-- DELETE [204 NO_CONTENT -> SUCCESS]
-    a. request to delete an existing 1 element over backend side using its id
-        i. URI [/resources/{idOfResource}]
-```
-
-***
-
 # Use cases:
 
 * [Asynchronous](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) processing as using the [`client-system`](https://github.com/muhamed-hassan/systems_integration/tree/master/client_system) in:
