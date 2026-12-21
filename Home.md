@@ -13,11 +13,11 @@ Add this [3rd party library](https://github.com/muhamed-hassan/java-http-client)
 
 ***
 
-# Use case(s:
+# Use case(s):
 
-[Asynchronous](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) processing as using the [`client-system`](https://github.com/muhamed-hassan/systems_integration/tree/master/client_system) in:
-* scheduled-jobs **`OR`**
-* messaging
+Integration with other backend systems via those components {scheduled-jobs, or messaging} in an [asynchronous](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) manner.
+
+The example of `backend_client-system` works in a synchronous manner on app startup to demonstrate the validity of Http-client, however it works with scheduled-jobs components or messaging components in action.
 
 ***
 
