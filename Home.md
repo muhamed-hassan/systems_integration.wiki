@@ -6,20 +6,18 @@ Add this [3rd party library](https://github.com/muhamed-hassan/java-http-client)
   - ```
     <dependency>
         <groupId>lib</groupId>
-        <artifactId>java-http-client</artifactId>
+        <artifactId>java-http-client-for-backend</artifactId>
         <version>1.0</version>
     </dependency>
     ```
 
 ***
 
-# Use cases:
+# Use case(s:
 
-* [Asynchronous](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) processing as using the [`client-system`](https://github.com/muhamed-hassan/systems_integration/tree/master/client_system) in:
-  - scheduled-jobs **`OR`**
-  - messaging
-
-* Synchronous processing as using the [`client-system`](https://github.com/muhamed-hassan/systems_integration/tree/master/client_system) in android-apps.
+[Asynchronous](https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)) processing as using the [`client-system`](https://github.com/muhamed-hassan/systems_integration/tree/master/client_system) in:
+* scheduled-jobs **`OR`**
+* messaging
 
 ***
 
